@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Sapiens: A Brief History of Humankind",
+    "url": "https://books.toscrape.com/catalogue/sapiens-a-brief-history-of-humankind_996/index.html",
+    "price_selector": "p.price_color",
+    "target_price": 50.00
+  },
+  {
+    "name": "The Requiem Red",
+    "url": "https://books.toscrape.com/catalogue/the-requiem-red_995/index.html",
+    "price_selector": "p.price_color",
+    "target_price": 25.00
+  },
+  {
+    "name": "Packard 255 G2 Laptop",
+    "url": "https://webscraper.io/test-sites/e-commerce/static/product/31",
+    "price_selector": "h4.price",
+    "target_price": 400.00
+  }
+]

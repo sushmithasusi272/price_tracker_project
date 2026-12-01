@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.log
+alert_state.json
+price_history.csv
+.venv/
